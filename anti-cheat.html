@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>心客方安全中心</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 100%; height: 100%; }
+  body {
+    background: #ff1818;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #1a1a1a;
+    padding: 32px;
+  }
+
+  /* 仿 ACE 窗口标题栏 */
+  .topbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 22px;
+    font-size: 15px;
+    color: #2b2b2b;
+  }
+  .topbar .code { opacity: .75; font-size: 13px; }
+
+  .logo {
+    width: min(340px, 50vw);
+    margin-bottom: 28px;
+  }
+
+  /* ACE 风格黄色三角警示图标 */
+  .warn {
+    width: 46px;
+    height: 42px;
+    margin-bottom: 22px;
+    position: relative;
+  }
+  .warn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #ffd400;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  }
+  .warn::after {
+    content: "!";
+    position: absolute;
+    left: 50%;
+    top: 52%;
+    transform: translate(-50%, -50%);
+    font-weight: 900;
+    font-size: 26px;
+    color: #1a1a1a;
+  }
+
+  .title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+  }
+
+  .desc {
+    font-size: 16px;
+    line-height: 2;
+    max-width: 720px;
+  }
+
+  .err-code {
+    margin-top: 26px;
+    font-size: 14px;
+    opacity: .8;
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <span>心客方安全中心</span>
+    <span class="code">[90d7d8939e80f1d22eaad7]</span>
+  </div>
+
+  <img class="logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SrCwbBt2co0xeJx0dvYchl0Unnf" alt="Minecraft 心客方反作弊">
+
+  <div class="warn"></div>
+
+  <div class="title"><span>安全警告</span></div>
+
+  <div class="desc">
+    <span>心客方安全系统检测到异常作弊行为</span><br>
+    <span>对局已强制终止，本局游戏数据不予记录</span><br>
+    <span>请等待服务器重启后重新尝试进入</span>
+  </div>
+
+  <div class="err-code"><span>(13-262437-151)</span></div>
+
+</body>
+</html>
+<!-- （注：内容由AI生成） -->
